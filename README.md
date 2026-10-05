@@ -1,16 +1,17 @@
 # Product Manager Stack
 
-**For PMs: turn strategy into roadmaps, specs, sprints, and the metrics to prove it shipped.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**For PMs: turn strategy into roadmaps, specs, sprints, and the metrics to prove it shipped.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-product-manager-stack).
 
 Reach for this when you own a product line and need to move from strategy to shipped, measurable outcomes without switching tools for every artifact. It carries you across the full PM loop: set OKRs, build a roadmap leadership trusts, ground decisions in personas and user flows, hand engineering crisp specs and tickets, run the sprint, then read the analytics to see if it worked. The result is a product org aligned on outcomes instead of a feature list - and a paper trail that survives the next reorg.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/product-manager-stack](https://skillme.dev/pack/product-manager-stack) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/product-manager-stack?utm_source=github&utm_medium=readme&utm_campaign=pack-product-manager-stack) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add product-roadmap technical-spec user-persona sprint-planning okr-builder product-analytics user-flow-mapper jira-ticket-writer --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/product-manager-stack`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -26,4 +27,4 @@ Reach for this when you own a product line and need to move from strategy to shi
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-product-manager-stack).
